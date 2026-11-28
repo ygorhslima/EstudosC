@@ -57,6 +57,3 @@ dotnet run
 ```
 
 O `dotnet run` compila o código para IL e já executa o programa usando o CLR.
-
-Próximo estudo:
-[[02 - Variáveis, constantes e tipos primitivos]]

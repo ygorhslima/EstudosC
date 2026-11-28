@@ -40,8 +40,3 @@ switch (codigoCargo) {
         break;
 }
 ```
-_(Nota: O C# também suporta o `switch expression`, uma sintaxe moderna e reduzida para retornar valores de forma direta baseada em padrões)._
-
-
-Estudo Anterior: [[03 - Operadores Aritméticos, Logicos e Relacionais]]
-Próximo estudo: [[05 - Repetições]]

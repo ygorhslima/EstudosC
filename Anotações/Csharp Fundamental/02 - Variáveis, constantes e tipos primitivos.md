@@ -54,7 +54,3 @@ const int MaximoTentativas = 3;
 ```
 
 _(Nota: O C# também possui o modificador `readonly`, que permite definir valores que só podem ser atribuídos no momento da declaração ou dentro de um construtor, diferindo do `const` que exige valor estático em tempo de compilação)._
-
-
-Estudo anterior: [[01 - O que é a linguagem Csharp e como funciona]]
-Próximo estudo: [[03 - Operadores Aritméticos, Logicos e Relacionais]]

@@ -107,6 +107,3 @@ public class SaldoInsuficienteException : Exception
     }
 }
 ```
-
-Estudo Anterior: [[13 - POO (Polimorfismo)]]
-Próximo Estudo: [[15 - Coleções (Estrutura de Dados)]]

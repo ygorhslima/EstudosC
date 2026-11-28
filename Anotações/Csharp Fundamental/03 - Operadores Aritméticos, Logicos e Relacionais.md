@@ -41,7 +41,3 @@ Utilizados para combinar ou inverter expressões booleanas.
 - **Curto-circuito (**_**Short-circuiting**_**):** Para `&&`, se o primeiro termo for `false`, o segundo nem é avaliado. Para `||`, se o primeiro termo for `true`, o segundo não é avaliado.
 
 - **Precedência:** Operadores aritméticos possuem precedência sobre os relacionais, e estes possuem precedência sobre os lógicos. Use parênteses `()` para forçar a ordem de avaliação desejada.
-
-
-Estudo Anterior: [[02 - Variáveis, constantes e tipos primitivos]]
-Próximo estudo: [[04 - Condições]]

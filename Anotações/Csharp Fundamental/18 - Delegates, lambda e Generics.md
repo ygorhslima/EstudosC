@@ -89,6 +89,3 @@ int numero = repoNumero.Obter();
 1. **Reutilização de Código:** Você escreve a lógica uma única vez para múltiplos tipos de dados.
 2. **Segurança de Tipo (Type Safety):** O compilador impede que você passe o tipo incorreto, reduzindo drasticamente bugs em produção.
 3. **Desempenho Superior:** Evita o _boxing_ e _unboxing_ (conversões entre tipos de valor e tipos de referência), o que economiza memória e processamento, especialmente em coleções.
-
-Estudo Anterior: [[15 - Coleções (Estrutura de Dados)]]
-Próximo Estudo: [[17 - LINQ]]

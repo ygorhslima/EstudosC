@@ -83,6 +83,3 @@ public class Gato : Animal
 
 - **Herança Simples**: O C# **não** suporta herança múltipla de classes (uma classe não pode herdar de duas classes ao mesmo tempo, como `class C : A, B` é proibido). No entanto, uma classe pode implementar **múltiplas interfaces**.
 - **Construtores não são herdados**: Os construtores da classe base não são herdados automaticamente. Se a classe pai exige parâmetros no construtor, a classe filha precisa repassá-los usando a palavra `base(...)`.
-
-Estudo Anterior: [[11 - POO (Encapsulamento)]]
-Próximo Estudo: [[13 - POO (Polimorfismo)]]

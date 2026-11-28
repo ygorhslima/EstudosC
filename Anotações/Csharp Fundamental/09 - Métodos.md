@@ -89,5 +89,3 @@ DobrarValor(ref valor);
 | **Por Valor**              | Sim (cópia do dado ou da referência) | Apenas se for tipo de referência e você modificar propriedades internas. | Nenhuma (padrão)  |
 | **Por Referência (`ref`)** | Não                                  | **Sim** (modifica o original diretamente)                                | `ref`             |
 | **Por Referência (`out`)** | Não                                  | **Sim** (usado para saída de dados)                                      | `out`             |
-Estudo Anterior: [[06 - Arrays e Matrizes]]
-Proximo Estudo: [[08 - POO (Classe e Objeto)]]

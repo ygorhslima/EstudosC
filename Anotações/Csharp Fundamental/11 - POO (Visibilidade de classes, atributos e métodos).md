@@ -16,6 +16,3 @@ Os níveis de visibilidade mais comuns na programação orientada a objetos (esp
 - **Visibilidade de Atributos:** Geralmente mantida como `private` para impedir que dados cruciais de um objeto sejam corrompidos externamente. Para interagir com eles de forma segura, utilizam-se métodos públicos (`getters` e `setters` ou propriedades).
 
 - **Visibilidade de Métodos:** Define quais ações o objeto expõe para o mundo exterior (`public`) e quais são apenas detalhes de funcionamento interno (`private`).
-
-Estudo Anterior: [[08 - POO (Classe e Objeto)]]
-Próximo Estudo: [[10 - POO (Métodos Getters e Setters)]]

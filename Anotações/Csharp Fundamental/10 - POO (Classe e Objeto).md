@@ -43,6 +43,3 @@ meuCarro.Modelo = "Sedan";
 meuCarro.Ano = 2026;
 meuCarro.Acelerar();
 ```
-
-Estudo Anterior: [[07 - Métodos]]
-Próximo Estudo [[09 - POO (Visibilidade de classes, atributos e métodos)]]

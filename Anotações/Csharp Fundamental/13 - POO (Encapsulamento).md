@@ -93,7 +93,3 @@ public class ContaCorrente : IContaBancaria
 
 - **Desacoplamento**: Quem usa a conta bancária interage apenas com `IContaBancaria`, sem precisar saber se a classe se chama `ContaCorrente`, `ContaPoupanca` ou como o saldo é calculado internamente.
 - **Padronização**: Garante que diferentes classes sigam rigorosamente o mesmo padrão de propriedades e métodos encapsulados.
-
-
-Estudo Anterior: [[10 - POO (Métodos Getters e Setters)]]
-Próximo Estudo: [[12 - POO (Herança)]]

@@ -113,7 +113,3 @@ public class Calculadora
 
 - **Extensibilidade**: Você pode adicionar novas classes filhas (ex: `Gerente : Funcionario`) sem precisar reescrever o código que consome a classe pai.
 - **Desacoplamento**: Reduz a necessidade de códigos cheios de estruturas `if/else` ou `switch` para verificar o tipo de um objeto.
-
-
-Estudo Anterior: [[12 - POO (Herança)]]
-Próximo Estudo: [[14 - Tratamento de Exceções]]

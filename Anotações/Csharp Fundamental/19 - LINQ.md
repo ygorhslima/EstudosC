@@ -85,6 +85,3 @@ O LINQ possui dezenas de métodos de extensão (pertencentes aos namespaces `Sys
 - **`ToList`**: Converte a sequência em uma `List<T>`.
 - **`ToArray`**: Converte a sequência em um array (`T[]`).
 - **`ToDictionary`**: Converte a sequência em um dicionário chave-valor (`Dictionary<TKey, TValue>`).
-
-Estudo Anterior: [[16 - Delegates, lambda e Generics]]
-Próximo Estudo: [[18 - Programação Assíncrona I (Async, await)]]

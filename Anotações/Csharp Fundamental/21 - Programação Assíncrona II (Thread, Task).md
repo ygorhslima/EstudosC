@@ -23,4 +23,4 @@ Uma **Task** (representada pelas classes `Task` e `Task<T>`) foi introduzida no 
 | **Retorno de dados** | Difícil de obter diretamente                    | Muito fácil (`Task<T>` traz o resultado)        |
 | **Uso recomendado**  | Cenários raros e de computação ultra-específica | Padrão moderno para operações I/O e paralelismo |
 
-Estudo Anterior: [[18 - Programação Assíncrona I (Async, await)]]
+Estudo Anterior: [[20 - Programação Assíncrona I (Async, await)]]

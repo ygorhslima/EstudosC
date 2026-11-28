@@ -46,6 +46,3 @@ foreach (string fruta in frutas) {
     Console.WriteLine($"Fruta: {fruta}");
 }
 ```
-
-Estudo anterior: [[04 - Condições]]
-Próximo Estudo: [[06 - Arrays e Matrizes]]

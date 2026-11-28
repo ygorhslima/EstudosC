@@ -29,6 +29,3 @@ public async Task<string> ObterDadosDaWebAsync()
 - **Responsividade (em aplicações desktop/mobile):** Impede que a tela "congele" ou pare de responder enquanto o usuário aguarda uma operação pesada.
 - **Legibilidade:** Antigamente, código assíncrono exigia o uso complexo de callbacks e eventos (modelo APM ou EAP). O `async`/`await` faz o código parecer sequencial e síncrono, facilitando a leitura e a manutenção.
 
-
-Estudo Anterior: [[17 - LINQ]]
-Próximo Estudo: [[19 - Programação Assíncrona II (Thread, Task)]]

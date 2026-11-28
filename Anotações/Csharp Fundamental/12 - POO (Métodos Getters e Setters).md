@@ -68,6 +68,3 @@ public class Livro
     }
 }
 ```
-
-Estudo Anterior: [[09 - POO (Visibilidade de classes, atributos e métodos)]]
-Próximo Estudo: [[11 - POO (Encapsulamento)]]

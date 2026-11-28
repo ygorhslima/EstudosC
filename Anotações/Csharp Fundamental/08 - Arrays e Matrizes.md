@@ -108,6 +108,3 @@ for (int i = 0; i < totalLinhas; i++) {
 
 - **`Length`**: Retorna o número total de elementos do array.
 - **`Rank`**: Retorna o número de dimensões do array (por exemplo, `1` para unidimensional).
-
-Estudo Anterior: [[05 - Repetições]]
-Próximo Estudo: [[07 - Métodos]]

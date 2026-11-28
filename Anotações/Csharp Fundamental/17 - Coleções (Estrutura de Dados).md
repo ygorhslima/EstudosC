@@ -79,7 +79,7 @@ bool adicionou = permissoes.Add("Leitura"); // Retorna false, pois já existe!
 As coleções e estruturas de dados no ecosistema .NET (C#) possuem métodos específicos otimizados para seus propósitos de armazenamento e manipulação. Abaixo estão os principais métodos de cada uma delas:
 ## 1. Array (Vetor) 
 
-Na página de Arrays eu detalho todos eles [[06 - Arrays e Matrizes]]
+Na página de Arrays eu detalho todos eles [[08 - Arrays e Matrizes]]
 ## 2. List (Lista Dinâmica)
 
 Uma lista redimensionável que permite acesso por índice e opera muito como um array dinâmico.
@@ -145,7 +145,4 @@ Armazena elementos únicos sem ordem garantida, otimizado para operações matem
 - **`IntersectWith(colecao)`**: Mantém apenas os elementos que estão presentes tanto no HashSet quanto na outra coleção.
 - **`ExceptWith(colecao)`**: Remove do HashSet todos os elementos contidos na outra coleção.
 - **`Clear()`**: Remove todos os elementos.
-
-Estudo Anterior: [[14 - Tratamento de Exceções]]
-Próximo Estudo: [[16 - Delegates, lambda e Generics]]
 
