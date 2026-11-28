@@ -11,10 +11,14 @@
             "id": "9f43bc9a790cff40",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Csharp Fundamental/17 - Coleções (Estrutura de Dados).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "17 - Coleções (Estrutura de Dados)"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 331.99609375
   },
   "right": {
     "id": "623055ae3266a73a",
@@ -186,6 +190,21 @@
   },
   "active": "9f43bc9a790cff40",
   "lastOpenFiles": [
+    "Csharp Fundamental/16 - Tratamento de Exceções.md",
+    "Csharp Fundamental/13 - POO (Encapsulamento).md",
+    "Csharp Fundamental/12 - POO (Métodos Getters e Setters).md",
+    "Csharp Fundamental/11 - POO (Visibilidade de classes, atributos e métodos).md",
+    "Csharp Fundamental/10 - POO (Classe e Objeto).md",
+    "Csharp Fundamental/09 - Métodos.md",
+    "Csharp Fundamental/08 - Arrays e Matrizes.md",
+    "Csharp Fundamental/07 - Repetições.md",
+    "Csharp Fundamental/06.2 - Especificadores de formatos.md",
+    "Csharp Fundamental/06 - Tratamento de Strings.md",
+    "Csharp Fundamental/02 - Variáveis, constantes e tipos primitivos.md",
+    "Csharp Fundamental/05 - namespace.md",
+    "Csharp Fundamental/04 - Condições.md",
+    "Csharp Fundamental/03 - Operadores Aritméticos, Logicos e Relacionais.md",
+    "Csharp Fundamental/01 - O que é a linguagem Csharp e como funciona.md",
     "Linkedin.md",
     "ASP NET/27 - Dtos.md",
     "ASP NET/26 - Services.md",
@@ -194,28 +213,14 @@
     "ASP NET/23 - Models.md",
     "ASP NET/22 - Attributes.md",
     "ASP NET",
-    "Sem título.md",
     "desafios.md",
     "sql/subindo postgreSQL no Docker.md",
-    "Csharp Fundamental/08 - Arrays e Matrizes.md",
     "sql",
     "linux",
     "docker",
     "git",
-    "Csharp Fundamental/07 - Repetições.md",
-    "Csharp Fundamental/06 - Tratamento de Strings.md",
-    "Csharp Fundamental/05 - namespace.md",
     "Csharp Fundamental/Ordem de estudos.md",
     "Csharp Fundamental/20 - Programação Assíncrona I (Async, await).md",
-    "Csharp Fundamental/21 - Programação Assíncrona II (Thread, Task).md",
-    "Csharp Fundamental/17 - Coleções (Estrutura de Dados).md",
-    "Csharp Fundamental/16 - Tratamento de Exceções.md",
-    "Csharp Fundamental/13 - POO (Encapsulamento).md",
-    "Csharp Fundamental/03 - Operadores Aritméticos, Logicos e Relacionais.md",
-    "Csharp Fundamental/11 - POO (Visibilidade de classes, atributos e métodos).md",
-    "Csharp Fundamental/19 - LINQ.md",
-    "Csharp Fundamental/18 - Delegates, lambda e Generics.md",
-    "Csharp Fundamental/15 - POO (Polimorfismo).md",
     "Csharp Fundamental"
   ]
 }

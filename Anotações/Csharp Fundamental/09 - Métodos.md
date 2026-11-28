@@ -59,33 +59,3 @@ Modificar(x, numeros);
 // x continua sendo 5
 // numeros[0] agora é 99
 ```
-
-### 2. Passagem por Referência (`ref`, `out`, `in`)
-
-Na passagem por referência, o método não recebe uma cópia, mas sim o **endereço de memória real** da variável original. Qualquer alteração feita no parâmetro reflete imediatamente na variável de fora.
-
-Para isso, usamos modificadores específicos:
-- **`ref`**: Indica que a variável é passada por referência. **Importante:** a variável precisa ser inicializada antes de ser passada para o método.
-- **`out`**: Similar ao `ref`, mas usado quando o método tem a responsabilidade de _atribuir_ um valor à variável (muito usado para retornar múltiplos valores). A variável não precisa estar inicializada antes.
-- **`in`**: Passa por referência, mas torna o parâmetro **somente leitura** (ótimo para otimizar a performance com structs grandes, impedindo que sejam copiadas na memória).
-
-#### Exemplo com `ref`:
-
-```cs
-void DobrarValor(ref int numero)
-{
-    numero = numero * 2; // Modifica diretamente a variável original
-}
-
-int valor = 10;
-DobrarValor(ref valor);
-// Agora 'valor' vale 20
-```
-
-### Resumo Prático
-
-| **Tipo**                   | **Cópia criada?**                    | **Afeta o original?**                                                    | **Palavra-chave** |
-| -------------------------- | ------------------------------------ | ------------------------------------------------------------------------ | ----------------- |
-| **Por Valor**              | Sim (cópia do dado ou da referência) | Apenas se for tipo de referência e você modificar propriedades internas. | Nenhuma (padrão)  |
-| **Por Referência (`ref`)** | Não                                  | **Sim** (modifica o original diretamente)                                | `ref`             |
-| **Por Referência (`out`)** | Não                                  | **Sim** (usado para saída de dados)                                      | `out`             |
