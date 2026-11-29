@@ -1,25 +1,20 @@
 namespace Classe04Static
 {
-    public class Jogador
+    public static class Jogador
     {
-        public int energia;
-        public bool vivo;
-        public string nome;
+        public static int Energia {get;set;}
+        public static bool Vivo {get;set;}
+        public static string ?Nome {get;set;}
 
-        public Jogador()
+        public static void IniciarJogador(string nome)
         {
-            nome = "josé";
-            energia = 200;
-            vivo = true;
+            Energia=100;
+            Vivo=true;
+            Nome=nome;
         }
-
-        public string Info()
+        public static void Info()
         {
-            return $"""
-            Nome: {nome}
-            Energia: {energia}
-            está vivo?: {vivo}
-            """;
+            Console.WriteLine($"Nome: {Nome}\nEnergia: {Energia}\nestá vivo?: {Vivo}");
         }
     }
 }

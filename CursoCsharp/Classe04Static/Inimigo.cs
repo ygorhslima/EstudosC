@@ -6,14 +6,13 @@ namespace Classe04Static
         public string nome;
         public Inimigo(string n)
         {
-            alerta=false;
-            nome=n;
+            alerta = false;
+            nome = n;
         }
-        public string Info()
+        public void Info()
         {
-            return $"""
-            Nome: {nome}
-            """;
+            Console.WriteLine($"Nome: {nome}");
+            Console.WriteLine($"Em alertas?: {(alerta ? "Sim": "Não")}");
         }
     }
 }
