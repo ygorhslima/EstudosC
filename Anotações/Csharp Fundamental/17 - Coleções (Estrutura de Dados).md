@@ -135,14 +135,3 @@ Armazena pares de chave e valor, permitindo buscas extremamente rápidas pela ch
 - **`Clear()`**: Remove todas as chaves e valores.
 - _Propriedades principais:_ `Keys` (retorna todas as chaves), `Values` (retorna todos os valores).
 
-## 7. HashSet (Conjunto)
-
-Armazena elementos únicos sem ordem garantida, otimizado para operações matemáticas de conjuntos.
-- **`Add(item)`**: Adiciona o item se ele ainda não existir (retorna `true` se adicionado).
-- **`Remove(item)`**: Remove o item especificado.
-- **`Contains(item)`**: Verifica se o elemento está presente.
-- **`UnionWith(colecao)`**: Une o HashSet com outra coleção (adiciona todos os elementos).
-- **`IntersectWith(colecao)`**: Mantém apenas os elementos que estão presentes tanto no HashSet quanto na outra coleção.
-- **`ExceptWith(colecao)`**: Remove do HashSet todos os elementos contidos na outra coleção.
-- **`Clear()`**: Remove todos os elementos.
-

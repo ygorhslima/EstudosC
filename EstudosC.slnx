@@ -3,6 +3,11 @@
     <Project Path="CursoCsharp/Arrays/Arrays.csproj" />
     <Project Path="CursoCsharp/Classe03SobrecargaDeConstrutores/Classe03SobrecargaDeConstrutores.csproj" />
     <Project Path="CursoCsharp/Classe04Static/Classe04Static.csproj" />
+    <Project Path="CursoCsharp/Classe05Heranca/Classe05Heranca.csproj" />
+    <Project Path="CursoCsharp/Classe06ConstrutorBase/Classe06ConstrutorBase.csproj" />
+    <Project Path="CursoCsharp/Classe08MetodosVirtuais/Classe08MetodosVirtuais.csproj" />
+    <Project Path="CursoCsharp/Classe09Abstract/Classe09Abstract.csproj" />
+    <Project Path="CursoCsharp/classe10GetSet/classe10GetSet.csproj" />
     <Project Path="CursoCsharp/Classes02Construtores/Classes02Construtores.csproj" />
     <Project Path="CursoCsharp/ClassesEObjetos/ClassesEObjetos.csproj" />
     <Project Path="CursoCsharp/ColecaoDictionary/ColecaoDictionary.csproj" />
@@ -17,6 +22,7 @@
     <Project Path="CursoCsharp/OperacoesComNumeros/OperacoesComNumeros.csproj" />
     <Project Path="CursoCsharp/OperacoesComStrings/OperacoesComStrings.csproj" />
     <Project Path="CursoCsharp/Operadores/Operadores.csproj" />
+    <Project Path="CursoCsharp/Struct01/Struct01.csproj" />
     <Project Path="CursoCsharp/Variaveis/Variaveis.csproj" />
   </Folder>
   <Folder Name="/CursoPOO/">
@@ -30,9 +36,5 @@
     <Project Path="CursoPOO/Aula09/Aula09.csproj" />
     <Project Path="CursoPOO/Aula10/Aula10.csproj" />
     <Project Path="CursoPOO/Aula12/Aula12.csproj" />
-  </Folder>
-  <Folder Name="/ExerciciosCsharp/">
-    <Project Path="ExerciciosCsharp/Ex01CentralControleDrones/Ex01CentralControleDrones.csproj" />
-    <Project Path="ExerciciosCsharp/Ex02EstacaoMonitoramentoClimatico/Ex02EstacaoMonitoramentoClimatico.csproj" />
   </Folder>
 </Solution>

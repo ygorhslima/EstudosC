@@ -1,4 +1,4 @@
-No ASP.NET Core, um **Model** (ou modelo) é uma classe (ou `record`) em C# que **representa os dados** com os quais a sua aplicação trabalha — seja para salvar no banco de dados, trafegar na API ou trafegar entre camadas.
+No ASP.NET Core, um **Model** (ou modelo/entidade) é uma classe (ou `record`) em C# que **representa os dados** com os quais a sua aplicação trabalha — seja para salvar no banco de dados, trafegar na API ou trafegar entre camadas.
 
 Na prática, em vez de deixar o model fazer _tudo_, é muito comum separá-los conforme a função:
 

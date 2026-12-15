@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "d247b04115d8cb75",
+        "id": "e31bbb44b676fcbb",
         "type": "tabs",
         "children": [
           {
-            "id": "9f43bc9a790cff40",
+            "id": "79baeb544607a461",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Csharp Fundamental/17 - Coleções (Estrutura de Dados).md",
+                "file": "ASP NET/27 - Dtos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "17 - Coleções (Estrutura de Dados)"
+              "title": "27 - Dtos"
+            }
+          },
+          {
+            "id": "40734a7c72e51ded",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sem título.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sem título"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 331.99609375
+    "width": 331.99609375,
+    "collapsed": true
   },
   "right": {
     "id": "623055ae3266a73a",
@@ -188,39 +204,39 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "9f43bc9a790cff40",
+  "active": "40734a7c72e51ded",
   "lastOpenFiles": [
+    "ASP NET/27 - Dtos.md",
+    "Sem título.md",
+    "ASP NET/24 - Data.md",
+    "ASP NET/23 - Models.md",
+    "ASP NET/26 - Services.md",
+    "ASP NET/25 - Controllers.md",
+    "Csharp Fundamental/19 - LINQ.md",
+    "Csharp Fundamental/18 - Delegates, lambda e Generics.md",
+    "Csharp Fundamental/17 - Coleções (Estrutura de Dados).md",
+    "Csharp Fundamental/08 - Arrays e Matrizes.md",
     "Csharp Fundamental/16 - Tratamento de Exceções.md",
+    "Csharp Fundamental/15 - POO (Polimorfismo).md",
+    "Csharp Fundamental/14 - POO (Herança).md",
     "Csharp Fundamental/13 - POO (Encapsulamento).md",
     "Csharp Fundamental/12 - POO (Métodos Getters e Setters).md",
     "Csharp Fundamental/11 - POO (Visibilidade de classes, atributos e métodos).md",
     "Csharp Fundamental/10 - POO (Classe e Objeto).md",
     "Csharp Fundamental/09 - Métodos.md",
-    "Csharp Fundamental/08 - Arrays e Matrizes.md",
-    "Csharp Fundamental/07 - Repetições.md",
     "Csharp Fundamental/06.2 - Especificadores de formatos.md",
     "Csharp Fundamental/06 - Tratamento de Strings.md",
+    "Csharp Fundamental/07 - Repetições.md",
     "Csharp Fundamental/02 - Variáveis, constantes e tipos primitivos.md",
     "Csharp Fundamental/05 - namespace.md",
     "Csharp Fundamental/04 - Condições.md",
     "Csharp Fundamental/03 - Operadores Aritméticos, Logicos e Relacionais.md",
     "Csharp Fundamental/01 - O que é a linguagem Csharp e como funciona.md",
-    "Linkedin.md",
-    "ASP NET/27 - Dtos.md",
-    "ASP NET/26 - Services.md",
-    "ASP NET/25 - Controllers.md",
-    "ASP NET/24 - Data.md",
-    "ASP NET/23 - Models.md",
-    "ASP NET/22 - Attributes.md",
     "ASP NET",
-    "desafios.md",
-    "sql/subindo postgreSQL no Docker.md",
     "sql",
     "linux",
     "docker",
     "git",
-    "Csharp Fundamental/Ordem de estudos.md",
-    "Csharp Fundamental/20 - Programação Assíncrona I (Async, await).md",
     "Csharp Fundamental"
   ]
 }
