@@ -37,4 +37,11 @@
     <Project Path="CursoPOO/Aula10/Aula10.csproj" />
     <Project Path="CursoPOO/Aula12/Aula12.csproj" />
   </Folder>
+  <Folder Name="/SOLID/">
+    <Project Path="SOLID/DIP/DIP.csproj" />
+    <Project Path="SOLID/ISP/ISP.csproj" />
+    <Project Path="SOLID/LSP/LSP.csproj" />
+    <Project Path="SOLID/OCP/OCP.csproj" />
+    <Project Path="SOLID/SRP/SRP.csproj" />
+  </Folder>
 </Solution>
